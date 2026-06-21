@@ -1,0 +1,103 @@
+.home-container {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.overlay {
+  height: 100%;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.9)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+/* Top Navigation */
+.nav-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 1px solid #f5c518;
+  color: #f5c518;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-btn:hover {
+  background-color: #f5c518;
+  color: black;
+  transform: scale(1.05);
+}
+
+.nav-btn.signup {
+  background-color: #f5c518;
+  color: black;
+}
+
+.nav-btn.signup:hover {
+  background-color: white;
+}
+
+/* Main Content */
+.home-content {
+  text-align: center;
+  margin-bottom: 100px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.home-content h1 {
+  font-size: 42px;
+  color: #f5c518;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.home-content p {
+  color: white;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* CTA Button */
+.start-btn {
+  padding: 12px 30px;
+  background-color: #f5c518;
+  color: black;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: white;
+  transform: scale(1.08);
+}
+
+/* Simple Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

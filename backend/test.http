@@ -1,0 +1,12 @@
+### Add Book
+POST http://localhost:5000/api/books/add
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzcyMzg3ODMzLCJleHAiOjE3NzIzOTE0MzN9.5lYlMzYICCWIwyQgA_Sd5MocIHbOWUnRP4otVrB8m6k
+
+{
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "category": "Programming",
+  "total_copies": 5,
+  "available_copies": 5
+}

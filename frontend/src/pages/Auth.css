@@ -1,0 +1,133 @@
+.auth-container {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-overlay {
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.9),
+    rgba(0, 0, 0, 0.85)
+  );
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: rgba(17, 17, 17, 0.95);
+  padding: 45px;
+  width: 360px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(245, 197, 24, 0.35);
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+}
+
+.auth-card h2 {
+  color: #f5c518;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #f5c518;
+  background-color: #222;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.auth-card input::placeholder {
+  color: #aaa;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border: 2px solid #f5c518;
+  box-shadow: 0 0 10px rgba(245, 197, 24, 0.4);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #f5c518;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: 0.5px;
+}
+
+.auth-btn:hover {
+  background-color: white;
+  transform: scale(1.03);
+}
+
+.auth-card p {
+  margin-top: 18px;
+  color: white;
+  font-size: 14px;
+}
+
+.auth-card a {
+  color: #f5c518;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+/* Success message */
+.success-msg {
+  margin-top: 18px;
+  color: #f5c518;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Error message */
+.error-msg {
+  margin-top: 18px;
+  color: #ff4d4d;
+  font-weight: bold;
+  font-size: 14px;
+}
+.role-select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #f5c518;
+  background-color: #222;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.role-select:focus {
+  outline: none;
+  border: 2px solid #f5c518;
+}
+.auth-top-nav {
+  position: fixed;   /* instead of absolute */
+  top: 30px;
+  right: 50px;
+  z-index: 1000;
+}
